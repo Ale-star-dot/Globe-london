@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────────
 //  Globe — Auto-generated Events Data
-//  Last updated: 2026-11-27 14:36 UTC
+//  Last updated: 2026-11-28 13:48 UTC
 //  Source: Eventbrite · Designmynight · Time Out · Resident Advisor
 //  DO NOT EDIT MANUALLY — this file is overwritten daily
 // ─────────────────────────────────────────────────────────────────
@@ -8,31 +8,6 @@
 const GLOBE_EVENTS = [
   {
     id: 1,
-    type: "performance",
-    category: "performance",
-    label: "Performance",
-    tag: "Performance",
-    tagClass: "tag-performance",
-    color: "#6B3FA0",
-    title: "Friday Live: Justin Caguiat",
-    artist: "",
-    venue: "Serpentine",
-    address: "Serpentine, London",
-    neighbourhood: "west-end",
-    lat: 51.5053, lng: -0.1759,
-    time: "See website",
-    date: "On Now",
-    price: "Free entry",
-    priceDisplay: "Free entry",
-    priceNum: 0,
-    bookingType: "free",
-    description: "Join us for an evening of film, performances and readings as part of 'Justin Caguiat: Change Ringing'. \u00a0 \n The post  Friday Live: Justin Caguiat  appeared first on  Serpentine Galleries .",
-    url: "https://www.serpentinegalleries.org/whats-on/friday-live-justin-caguiat/",
-    highlight: false,
-    sponsored: false,
-  },
-  {
-    id: 2,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -57,7 +32,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 3,
+    id: 2,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -82,7 +57,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 4,
+    id: 3,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -107,7 +82,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 5,
+    id: 4,
     type: "talk",
     category: "talk",
     label: "Artist Talk",
@@ -132,7 +107,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 6,
+    id: 5,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -157,7 +132,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 7,
+    id: 6,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -182,7 +157,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 8,
+    id: 7,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -207,7 +182,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 9,
+    id: 8,
     type: "exhibition",
     category: "exhibition",
     label: "Exhibition",
@@ -228,6 +203,31 @@ const GLOBE_EVENTS = [
     bookingType: "free",
     description: "Step into Matt Copson\u2019s first major solo exhibition in the UK at Serpentine North. Discover Copson\u2019s celebrated work, spanning laser animation, sculpture, animatronics and sound.  \n The post  Matt Copson  appeared first on  Serpentine Galleries .",
     url: "https://www.serpentinegalleries.org/whats-on/matt-copson/",
+    highlight: false,
+    sponsored: false,
+  },
+  {
+    id: 9,
+    type: "exhibition",
+    category: "exhibition",
+    label: "Exhibition",
+    tag: "Exhibition",
+    tagClass: "tag-exhibition",
+    color: "#D4A020",
+    title: "Adrian Piper, I\u2019m This Space: Selected Works 1967 \u2013 2027",
+    artist: "",
+    venue: "Serpentine",
+    address: "Serpentine, London",
+    neighbourhood: "west-end",
+    lat: 51.5053, lng: -0.1759,
+    time: "See website",
+    date: "On Now",
+    price: "Free entry",
+    priceDisplay: "Free entry",
+    priceNum: 0,
+    bookingType: "free",
+    description: "Experience Adrian Piper\u2019s use of irony, humour and audience participation to challenge beliefs about the construction of race, gender and truth. \n The post  Adrian Piper, I&#8217;m This Space: Selected Works 1967 &#8211; 2027  appeared first on  Serpentine Galleries .",
+    url: "https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/",
     highlight: false,
     sponsored: false,
   },
