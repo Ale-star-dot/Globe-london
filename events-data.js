@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────────
 //  Globe — Auto-generated Events Data
-//  Last updated: 2026-12-11 21:38 UTC
+//  Last updated: 2026-12-12 20:20 UTC
 //  Source: Eventbrite · Designmynight · Time Out · Resident Advisor
 //  DO NOT EDIT MANUALLY — this file is overwritten daily
 // ─────────────────────────────────────────────────────────────────
@@ -496,7 +496,7 @@ const GLOBE_EVENTS = [
     neighbourhood: "central-london",
     lat: 51.4897, lng: -0.1594,
     time: "See website",
-    date: "Today",
+    date: "On Now",
     price: "Free entry",
     priceDisplay: "Free entry",
     priceNum: 0,
@@ -521,7 +521,7 @@ const GLOBE_EVENTS = [
     neighbourhood: "central-london",
     lat: 51.4897, lng: -0.1594,
     time: "See website",
-    date: "Today",
+    date: "On Now",
     price: "Free entry",
     priceDisplay: "Free entry",
     priceNum: 0,
@@ -546,7 +546,7 @@ const GLOBE_EVENTS = [
     neighbourhood: "central-london",
     lat: 51.4897, lng: -0.1594,
     time: "See website",
-    date: "Today",
+    date: "On Now",
     price: "Free entry",
     priceDisplay: "Free entry",
     priceNum: 0,
