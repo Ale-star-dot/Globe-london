@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────────
 //  Globe — Auto-generated Events Data
-//  Last updated: 2026-12-21 12:31 UTC
+//  Last updated: 2026-12-22 12:21 UTC
 //  Source: Eventbrite · Designmynight · Time Out · Resident Advisor
 //  DO NOT EDIT MANUALLY — this file is overwritten daily
 // ─────────────────────────────────────────────────────────────────
@@ -239,6 +239,31 @@ const GLOBE_EVENTS = [
     tag: "Gallery Opening",
     tagClass: "tag-opening",
     color: "#C8102E",
+    title: "The SLG announces its upcoming programme for 2027",
+    artist: "",
+    venue: "South London Gallery",
+    address: "South London Gallery, London",
+    neighbourhood: "southbank",
+    lat: 51.471, lng: -0.0643,
+    time: "See website",
+    date: "On Now",
+    price: "Free entry",
+    priceDisplay: "Free entry",
+    priceNum: 0,
+    bookingType: "free",
+    description: "The post  The SLG announces its upcoming programme for 2027  appeared first on  South London Gallery .",
+    url: "https://www.southlondongallery.org/journal/the-slg-announces-its-upcoming-programme-for-2027",
+    highlight: false,
+    sponsored: false,
+  },
+  {
+    id: 11,
+    type: "gallery",
+    category: "opening",
+    label: "Gallery Opening",
+    tag: "Gallery Opening",
+    tagClass: "tag-opening",
+    color: "#C8102E",
     title: "Niall Deegan: Teacher Fellowship Reflection",
     artist: "",
     venue: "South London Gallery",
@@ -257,7 +282,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 11,
+    id: 12,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -282,7 +307,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 12,
+    id: 13,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -307,7 +332,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 13,
+    id: 14,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -332,7 +357,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 14,
+    id: 15,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -357,7 +382,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 15,
+    id: 16,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -382,7 +407,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 16,
+    id: 17,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -407,7 +432,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 17,
+    id: 18,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -432,7 +457,7 @@ const GLOBE_EVENTS = [
     sponsored: false,
   },
   {
-    id: 18,
+    id: 19,
     type: "gallery",
     category: "opening",
     label: "Gallery Opening",
@@ -453,31 +478,6 @@ const GLOBE_EVENTS = [
     bookingType: "free",
     description: "The post  Ufuoma Essi from A Month of Single Frames to curate South by South film programme for 2026  appeared first on  South London Gallery .",
     url: "https://www.southlondongallery.org/journal/ufuoma-essi-from-a-month-of-single-frames-to-curate-south-by-south-film-programme-for-2026",
-    highlight: false,
-    sponsored: false,
-  },
-  {
-    id: 19,
-    type: "performance",
-    category: "performance",
-    label: "Performance",
-    tag: "Performance",
-    tagClass: "tag-performance",
-    color: "#6B3FA0",
-    title: "Shortwave: A New Sound and Performance Festival",
-    artist: "",
-    venue: "South London Gallery",
-    address: "South London Gallery, London",
-    neighbourhood: "southbank",
-    lat: 51.471, lng: -0.0643,
-    time: "See website",
-    date: "On Now",
-    price: "Free entry",
-    priceDisplay: "Free entry",
-    priceNum: 0,
-    bookingType: "free",
-    description: "The post  Shortwave: A New Sound and Performance Festival  appeared first on  South London Gallery .",
-    url: "https://www.southlondongallery.org/journal/shortwave-a-new-sound-and-performance-festival",
     highlight: false,
     sponsored: false,
   },
